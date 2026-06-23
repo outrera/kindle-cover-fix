@@ -1,0 +1,8 @@
+ebook-upload/*.azw3
+ebook-upload/*.mobi
+ebook-upload/*.epub
+bakcup/
+kindle_mount/
+__pycache__/
+*.pyc
+/tmp/
